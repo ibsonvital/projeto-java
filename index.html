@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Experiência Prática III - SPA</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="#/" data-link>Home</a>
+      <a href="#/sobre" data-link>Sobre</a>
+      <a href="#/contato" data-link>Contato</a>
+    </nav>
+  </header>
+
+  <main id="app"><!-- SPA content rendered here --></main>
+
+  <template id="tpl-loading">
+    <section class="center">
+      <h2>Carregando…</h2>
+    </section>
+  </template>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
